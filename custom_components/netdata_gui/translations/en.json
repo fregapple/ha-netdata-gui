@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Netdata",
+        "description": "Use the same host, port and name as your existing Netdata sensor configuration.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "name": "Sensor name prefix"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not retrieve metrics from Netdata.",
+      "invalid_host": "Enter a hostname or IP address, not a URL."
+    },
+    "abort": {
+      "already_configured": "Netdata GUI is already configured."
+    }
+  }
+}

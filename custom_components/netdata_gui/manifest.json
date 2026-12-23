@@ -1,0 +1,14 @@
+{
+  "domain": "netdata_gui",
+  "name": "Netdata GUI",
+  "version": "0.1.0",
+  "config_flow": true,
+  "single_config_entry": true,
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
+  "after_dependencies": ["netdata"],
+  "documentation": "https://github.com/fregapple/ha-netdata-gui",
+  "issue_tracker": "https://github.com/fregapple/ha-netdata-gui/issues",
+  "codeowners": []
+}
